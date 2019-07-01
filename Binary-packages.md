@@ -8,3 +8,7 @@ Here is a list of binary packages of PDF-Arranger.
 * [Microsoft® Windows®](https://github.com/jeromerobert/pdfarranger/releases)
 
 Additions and updates are welcome.
+
+### Repology
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/pdfarranger.svg)](https://repology.org/project/pdfarranger/versions)
