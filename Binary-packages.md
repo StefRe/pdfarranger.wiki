@@ -7,6 +7,7 @@ Here is a list of binary packages of PDF-Arranger.
 * [Fedora COPR](https://copr.fedorainfracloud.org/coprs/dreua/python-pdfarranger) (see [#77](https://github.com/jeromerobert/pdfarranger/issues/77))
 * [pkgs.org](https://pkgs.org/download/pdfarranger)
 * [Microsoft® Windows®](https://github.com/jeromerobert/pdfarranger/releases)
+* [Linux Uprising PPA for Ubuntu](https://launchpad.net/~linuxuprising/+archive/ubuntu/apps)
 
 Additions and updates are welcome.
 
