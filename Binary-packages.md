@@ -1,3 +1,5 @@
+[<img align="right" src="https://repology.org/badge/vertical-allrepos/pdfarranger.svg" alt="Repology packaging status for pdfarranger">](https://repology.org/project/pdfarranger/versions)
+
 Here is a list of binary packages of PDF-Arranger.
 
 * [Arch Linux](https://www.archlinux.org/packages/community/any/pdfarranger)
@@ -11,7 +13,3 @@ Here is a list of binary packages of PDF-Arranger.
 * [pkgs.org](https://pkgs.org/download/pdfarranger)
 
 Additions and updates are welcome.
-
-### Repology
-
-[![Packaging status](https://repology.org/badge/vertical-allrepos/pdfarranger.svg)](https://repology.org/project/pdfarranger/versions)
