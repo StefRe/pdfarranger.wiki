@@ -8,7 +8,8 @@ Here is a list of binary packages of PDF-Arranger.
 * [Linux Uprising PPA for Ubuntu](https://launchpad.net/~linuxuprising/+archive/ubuntu/apps)
 * [Flatpak](https://flathub.org/apps/details/com.github.jeromerobert.pdfarranger) (see [#37](https://github.com/jeromerobert/pdfarranger/issues/37), [build recipe](https://github.com/flathub/com.github.jeromerobert.pdfarranger))
 * [Microsoft® Windows®](https://github.com/jeromerobert/pdfarranger/releases)
-* [openSUSE Tumbleweed (Copr build)](https://copr.fedorainfracloud.org/coprs/dreua/pdfarranger-openSUSE/) (see [#151](https://github.com/jeromerobert/pdfarranger/issues/151), [spec file](https://github.com/dreua/pdfarranger-rpmspec/blob/opensuse/pdfarranger.spec))
+* [OpenMandriva](https://github.com/OpenMandrivaAssociation/pdfarranger)
+* [openSUSE Build Service](https://build.opensuse.org/package/show/Office/pdfarranger)
 * [Fedora](https://src.fedoraproject.org/rpms/pdfarranger)
 * [pkgs.org](https://pkgs.org/download/pdfarranger)
 
