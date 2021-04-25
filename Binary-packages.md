@@ -2,6 +2,7 @@
 
 Here is a list of binary packages of PDF-Arranger.
 
+* Alpine Linux (work in progress, see [#466](https://github.com/pdfarranger/pdfarranger/issues/466))
 * [Arch Linux](https://www.archlinux.org/packages/community/any/pdfarranger)
 * [Arch Linux User Repository](https://aur.archlinux.org/packages/pdfarranger-git)
 * [Debian (and Ubuntu)](https://tracker.debian.org/pkg/pdfarranger) (see [#35](https://github.com/jeromerobert/pdfarranger/issues/35))
