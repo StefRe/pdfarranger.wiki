@@ -3,7 +3,8 @@
 - [GNOME / Document Scanner · GitLab](https://gitlab.gnome.org/GNOME/simple-scan) (Best tool for manual duplex scanning imo)
 - qpdf-cli
 - scanimage (cli based scanning)
-- [Inkscape](https://inkscape.org), creation and editing of single-page PDFs
+- [Inkscape](https://inkscape.org), Vectorial drawing software. Nice for creation and editing of single-page PDFs
+- [Gimp](https://www.gimp.org), Photo retouching, image composition and image authoring. Nice for improvement of poor quality scanned image.
 
 ### Other
 - pdf-stapler [hellerbarde/stapler: A small utility making use of the pypdf library to provide a (somewhat) lighter alternative to pdftk](https://github.com/hellerbarde/stapler) (Command line only, based on PyPDF2. qpdf could be a better alternative)
