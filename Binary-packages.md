@@ -14,4 +14,6 @@ Here is a list of binary packages of PDF-Arranger.
 * [Fedora](https://src.fedoraproject.org/rpms/pdfarranger)
 * [pkgs.org](https://pkgs.org/download/pdfarranger)
 
+Microsoft® Windows® nightly builds can be found in the [Github Actions tab](https://github.com/pdfarranger/pdfarranger/actions?query=branch%3Amain). Click the latest `main` build and see `pdfarranger-windows-portable-zip` and `pdfarranger-windows-installer-msi` at the bottom. You must be authenticated on Github.
+
 Additions and updates are welcome.
