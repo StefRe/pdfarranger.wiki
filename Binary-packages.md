@@ -1,14 +1,15 @@
 [<img align="right" src="https://repology.org/badge/vertical-allrepos/pdfarranger.svg?exclude_unsupported=1" alt="Repology packaging status for pdfarranger">](https://repology.org/project/pdfarranger/versions)
 
-Here is a list of binary packages of PDF-Arranger.
+PDF Arranger has been packaged for the following platforms:
 
-* Alpine Linux (work in progress, see [#466](https://github.com/pdfarranger/pdfarranger/issues/466))
+* Alpine Linux (see [#466](https://github.com/pdfarranger/pdfarranger/issues/466))
 * [Arch Linux](https://www.archlinux.org/packages/community/any/pdfarranger)
 * [Arch Linux User Repository](https://aur.archlinux.org/packages/pdfarranger-git)
 * [Debian (and Ubuntu)](https://tracker.debian.org/pkg/pdfarranger) (see [#35](https://github.com/jeromerobert/pdfarranger/issues/35))
 * [Linux Uprising PPA for Ubuntu](https://launchpad.net/~linuxuprising/+archive/ubuntu/apps)
 * [Flatpak](https://flathub.org/apps/details/com.github.jeromerobert.pdfarranger) (see [#37](https://github.com/jeromerobert/pdfarranger/issues/37), [build recipe](https://github.com/flathub/com.github.jeromerobert.pdfarranger))
-* [Microsoft Windows](https://github.com/jeromerobert/pdfarranger/releases)
+* [Microsoft Windows](https://github.com/jeromerobert/pdfarranger/releases) (Official installer / portable ZIP)
+* An unofficial Winget package for Microsoft Windows is available ([winget.run](https://winget.run/pkg/PDFArranger/PDFArranger), [recipe](https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PDFArranger/PDFArranger))
 * [OpenMandriva](https://github.com/OpenMandrivaAssociation/pdfarranger)
 * [openSUSE Build Service](https://build.opensuse.org/package/show/Office/pdfarranger)
 * [Fedora](https://src.fedoraproject.org/rpms/pdfarranger)
