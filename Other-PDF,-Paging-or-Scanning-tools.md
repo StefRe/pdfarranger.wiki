@@ -11,6 +11,6 @@
 - pdf-stapler [hellerbarde/stapler: A small utility making use of the pypdf library to provide a (somewhat) lighter alternative to pdftk](https://github.com/hellerbarde/stapler) (Command line only, based on PyPDF2. qpdf could be a better alternative)
 
 ### @dreua's opinion
-PyPDF and its forks are not maintained and the libraries as well as all tools using them should be avoided when possible. Sooner or later you will have a PDF where PyPDF fails. Switching from PyPDF2 to pikepdf (based on qpdf) was one big step in making PDF Arranger a long term success.
+PyPDF and its forks are not maintained and the libraries as well as all tools using them should be avoided when possible. Sooner or later you will have a PDF where PyPDF fails. Switching from PyPDF2 to pikepdf (based on qpdf) was one big step in making PDF Arranger a long term success. [Update: This is based on my assessment around 2021, there seems to be new development and maybe an imporved situation around PyPDF in the meantime.]
 
 Paperwork is quite impressive and a great tool for a "paperless (home-) office". Make sure you use the latest version (2.x)!
