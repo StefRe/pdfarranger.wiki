@@ -13,6 +13,10 @@ PDF Arranger has been packaged for the following platforms:
 * [Fedora](https://src.fedoraproject.org/rpms/pdfarranger)
 * [pkgs.org](https://pkgs.org/download/pdfarranger)
 
-Nightly builds for Microsoft Windows can be found in the [Github Actions tab](https://github.com/pdfarranger/pdfarranger/actions/workflows/install.yml?query=branch%3Amain+event%3Apush+is%3Asuccess). Click the latest build of the `main` branch and see `pdfarranger-windows-portable-zip` and `pdfarranger-windows-installer-msi` at the bottom. You must be authenticated on Github.
+Nightly builds for Microsoft Windows can be found in the [Github Actions tab[^1]](https://github.com/pdfarranger/pdfarranger/actions/workflows/install.yml?query=branch%3Amain+event%3Apush+is%3Asuccess). Click the heading of the topmost build and download `pdfarranger-windows-portable-zip` or `pdfarranger-windows-installer-msi` at the bottom. You must be authenticated on Github to download artifacts.
 
 Additions and updates are welcome.
+
+[^1]: This link will filter for successful builds on the main branch. Everything on the main branch has been reviewed by at least one of the maintainers. Builds from other branches may contain unreviewed code so take extra care if you consider to download and install those.
+
+Please blame Github for the broken formatting of the footnote here: https://github.com/orgs/community/discussions/56433?sort=top
