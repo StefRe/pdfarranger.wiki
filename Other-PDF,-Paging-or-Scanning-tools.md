@@ -1,4 +1,5 @@
 ### Recommended
+- [Libreoffice Draw](https://www.libreoffice.org/discover/draw/) allows you to edit page contents
 - [paperwork](https://gitlab.gnome.org/World/OpenPaperwork/paperwork) (Great for document archival, features scanning, OCR, tagging, powerful full text search)
 - [GNOME / Document Scanner · GitLab](https://gitlab.gnome.org/GNOME/simple-scan) (Best tool for manual duplex scanning imo)
 - qpdf-cli
